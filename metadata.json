@@ -1,0 +1,6 @@
+{
+  "name": "M.E Boilers",
+  "description": "24/7 Boiler, Gas & Plumbing Services in Daubhill, UK. Installations, emergency repairs, gas safety certificates, and pipework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
